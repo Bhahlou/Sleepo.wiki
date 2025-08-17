@@ -1,17 +1,32 @@
-# MRT Note Importer
+# Raid Setup Importer
 
-MRT Note Importer is a feature to mass import your MRT notes from a JSON object or a base64 string.
+Raid Setup Importer is a feature to mass import the configuration of your raid from a JSON object (that you can set-up upfront in a Google Sheet for instance).
 Method Raid Tools addon must indeed be loaded for this features to work.
 
 ## Prepare your input
 Your input must be a JSON object in the following format:
 `{
-  "NoteTitle1": "NoteContent",
-  "NoteTitle2": "NoteContent",
-  ...
+  "MRTNotes": {
+    "NoteName1": "Note",
+    "NoteName2": "Note",
+  },
+  "RaidGroups": [
+    "Player1",
+    "Player2",
+    "etc",
+  ],
+  "StormlashRotation": [
+    "Shaman1",
+    "Shaman2",
+    "etc",
+  ],
+  "BannerRotation": [
+    "Warrior1",
+    "Warrior2",
+    "etc"
+  ]
 }`
 
-This JSON can be base64 encoded using tools such as [Base64 Encode](https://www.base64encode.org/)
 ## How to use
 
 First, type _`/sp mrt`_ in chat, to display the importer:

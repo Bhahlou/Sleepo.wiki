@@ -51,7 +51,8 @@ If everything goes right, the following messages appear in your chat
 
 You can automatically rearrange your raid group based on this by typing _`/mrt raidgroup sleepo`_ in your chat
 
-- It pushes an event `WA_SLEEPO_SAVE_SB_ROTATION` with the stormlash and banner rotation, that you can further catch with WeakAuras to handle those rotations during the raid. (the Sleepo aura that handles that is at the moment not public)
+- It saves the rotation in addon database, and pushes an event `WA_SLEEPO_NEW_SB_ROTATION`, allowing you trigger WeakAuras to get and handle those rotations during the raid. You can get the rotation using custom lua code `Sleepo.DB:get("StormlashBannerRotation")`. Here is how looks the rotation object:
+
 `[1]={ 
   class="SHAMAN", 
   player={ 
